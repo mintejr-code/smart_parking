@@ -1,1 +1,13 @@
-/dataset/PKLot
+# Source data and derived dataset/model artifacts
+/dataset/PKLot/
+/processed_dataset/
+/models/
+
+# Python environments and generated files
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.log
+.pytest_cache/
+.DS_Store

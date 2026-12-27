@@ -1,0 +1,737 @@
+{
+  "dataset_name": "PKLot",
+  "dataset_version": "1.7.1",
+  "metadata_file_present": true,
+  "fiftyone_config_present": true,
+  "samples_file": "PKLot/samples.json",
+  "sample_count": 12416,
+  "image_count": 12416,
+  "missing_image_count": 0,
+  "missing_images_examples": [],
+  "parking_space_count": 719528,
+  "occupancy_counts": {
+    "vacant": 357978,
+    "occupied": 335777,
+    "unknown": 25773
+  },
+  "parking_lot_sample_counts": {
+    "pucpr": 4473,
+    "ufpr04": 3791,
+    "ufpr05": 4152
+  },
+  "weather_sample_counts": {
+    "sunny": 6912,
+    "cloudy": 4162,
+    "rainy": 1342
+  },
+  "date_sample_counts": {
+    "2012-09-11": 36,
+    "2012-09-12": 141,
+    "2012-09-13": 124,
+    "2012-09-14": 110,
+    "2012-09-15": 148,
+    "2012-09-16": 143,
+    "2012-09-17": 147,
+    "2012-09-18": 148,
+    "2012-09-19": 137,
+    "2012-09-20": 149,
+    "2012-09-21": 127,
+    "2012-09-28": 150,
+    "2012-09-29": 20,
+    "2012-10-05": 10,
+    "2012-10-09": 15,
+    "2012-10-11": 185,
+    "2012-10-12": 154,
+    "2012-10-13": 155,
+    "2012-10-14": 149,
+    "2012-10-15": 157,
+    "2012-10-16": 145,
+    "2012-10-17": 68,
+    "2012-10-23": 11,
+    "2012-10-25": 136,
+    "2012-10-26": 159,
+    "2012-10-27": 156,
+    "2012-10-28": 156,
+    "2012-10-29": 161,
+    "2012-10-30": 53,
+    "2012-10-31": 135,
+    "2012-11-06": 99,
+    "2012-11-07": 102,
+    "2012-11-08": 162,
+    "2012-11-09": 161,
+    "2012-11-10": 160,
+    "2012-11-11": 160,
+    "2012-11-20": 44,
+    "2012-12-07": 49,
+    "2012-12-08": 141,
+    "2012-12-11": 67,
+    "2012-12-12": 120,
+    "2012-12-13": 142,
+    "2012-12-14": 162,
+    "2012-12-15": 88,
+    "2012-12-16": 106,
+    "2012-12-17": 131,
+    "2012-12-18": 137,
+    "2012-12-19": 107,
+    "2012-12-20": 132,
+    "2012-12-21": 113,
+    "2012-12-22": 130,
+    "2012-12-23": 156,
+    "2012-12-24": 156,
+    "2012-12-25": 134,
+    "2012-12-26": 137,
+    "2012-12-27": 58,
+    "2012-12-28": 154,
+    "2012-12-29": 120,
+    "2013-01-15": 83,
+    "2013-01-16": 141,
+    "2013-01-17": 157,
+    "2013-01-18": 147,
+    "2013-01-19": 152,
+    "2013-01-20": 158,
+    "2013-01-21": 164,
+    "2013-01-22": 164,
+    "2013-01-29": 85,
+    "2013-02-22": 154,
+    "2013-02-23": 154,
+    "2013-02-24": 152,
+    "2013-02-26": 69,
+    "2013-02-28": 10,
+    "2013-03-01": 14,
+    "2013-03-02": 152,
+    "2013-03-03": 152,
+    "2013-03-05": 138,
+    "2013-03-06": 146,
+    "2013-03-09": 147,
+    "2013-03-10": 148,
+    "2013-03-11": 146,
+    "2013-03-12": 146,
+    "2013-03-13": 145,
+    "2013-03-14": 147,
+    "2013-03-15": 145,
+    "2013-03-16": 147,
+    "2013-03-17": 145,
+    "2013-03-18": 144,
+    "2013-03-19": 142,
+    "2013-03-20": 142,
+    "2013-03-21": 146,
+    "2013-03-22": 90,
+    "2013-04-08": 4,
+    "2013-04-09": 141,
+    "2013-04-10": 143,
+    "2013-04-11": 143,
+    "2013-04-12": 135,
+    "2013-04-13": 137,
+    "2013-04-14": 137,
+    "2013-04-15": 138,
+    "2013-04-16": 53
+  },
+  "sample_fields": [
+    "_dataset_id",
+    "_id",
+    "_media_type",
+    "_rand",
+    "created_at",
+    "date",
+    "filepath",
+    "last_modified_at",
+    "metadata",
+    "parking_spaces",
+    "parking_timestamp",
+    "source",
+    "tags",
+    "weather"
+  ],
+  "parking_space_fields": [
+    "_cls",
+    "_id",
+    "attributes",
+    "closed",
+    "filled",
+    "index",
+    "label",
+    "occupancy_status",
+    "points",
+    "space_id",
+    "tags"
+  ],
+  "geometry_types": {
+    "quadrilateral": 711856,
+    "empty": 7672
+  },
+  "malformed_count": 7672,
+  "malformed_examples": [],
+  "annotation_error_count": 7672,
+  "annotation_error_examples": [
+    {
+      "sample": "6763",
+      "space_id": "1",
+      "error": "empty polygon points"
+    },
+    {
+      "sample": "6763",
+      "space_id": "2",
+      "error": "empty polygon points"
+    },
+    {
+      "sample": "6763",
+      "space_id": "3",
+      "error": "empty polygon points"
+    },
+    {
+      "sample": "6763",
+      "space_id": "4",
+      "error": "empty polygon points"
+    },
+    {
+      "sample": "6763",
+      "space_id": "5",
+      "error": "empty polygon points"
+    },
+    {
+      "sample": "6763",
+      "space_id": "6",
+      "error": "empty polygon points"
+    },
+    {
+      "sample": "6763",
+      "space_id": "7",
+      "error": "empty polygon points"
+    },
+    {
+      "sample": "6763",
+      "space_id": "8",
+      "error": "empty polygon points"
+    },
+    {
+      "sample": "6763",
+      "space_id": "9",
+      "error": "empty polygon points"
+    },
+    {
+      "sample": "6763",
+      "space_id": "10",
+      "error": "empty polygon points"
+    },
+    {
+      "sample": "6763",
+      "space_id": "11",
+      "error": "empty polygon points"
+    },
+    {
+      "sample": "6763",
+      "space_id": "12",
+      "error": "empty polygon points"
+    },
+    {
+      "sample": "6763",
+      "space_id": "13",
+      "error": "empty polygon points"
+    },
+    {
+      "sample": "6763",
+      "space_id": "14",
+      "error": "empty polygon points"
+    },
+    {
+      "sample": "6763",
+      "space_id": "15",
+      "error": "empty polygon points"
+    },
+    {
+      "sample": "6763",
+      "space_id": "16",
+      "error": "empty polygon points"
+    },
+    {
+      "sample": "6763",
+      "space_id": "17",
+      "error": "empty polygon points"
+    },
+    {
+      "sample": "6763",
+      "space_id": "18",
+      "error": "empty polygon points"
+    },
+    {
+      "sample": "6763",
+      "space_id": "19",
+      "error": "empty polygon points"
+    },
+    {
+      "sample": "6763",
+      "space_id": "20",
+      "error": "empty polygon points"
+    },
+    {
+      "sample": "6763",
+      "space_id": "21",
+      "error": "empty polygon points"
+    },
+    {
+      "sample": "6763",
+      "space_id": "22",
+      "error": "empty polygon points"
+    },
+    {
+      "sample": "6763",
+      "space_id": "23",
+      "error": "empty polygon points"
+    },
+    {
+      "sample": "6763",
+      "space_id": "24",
+      "error": "empty polygon points"
+    },
+    {
+      "sample": "6763",
+      "space_id": "25",
+      "error": "empty polygon points"
+    },
+    {
+      "sample": "6763",
+      "space_id": "26",
+      "error": "empty polygon points"
+    },
+    {
+      "sample": "6763",
+      "space_id": "27",
+      "error": "empty polygon points"
+    },
+    {
+      "sample": "6763",
+      "space_id": "28",
+      "error": "empty polygon points"
+    },
+    {
+      "sample": "6764",
+      "space_id": "1",
+      "error": "empty polygon points"
+    },
+    {
+      "sample": "6764",
+      "space_id": "2",
+      "error": "empty polygon points"
+    },
+    {
+      "sample": "6764",
+      "space_id": "3",
+      "error": "empty polygon points"
+    },
+    {
+      "sample": "6764",
+      "space_id": "4",
+      "error": "empty polygon points"
+    },
+    {
+      "sample": "6764",
+      "space_id": "5",
+      "error": "empty polygon points"
+    },
+    {
+      "sample": "6764",
+      "space_id": "6",
+      "error": "empty polygon points"
+    },
+    {
+      "sample": "6764",
+      "space_id": "7",
+      "error": "empty polygon points"
+    },
+    {
+      "sample": "6764",
+      "space_id": "8",
+      "error": "empty polygon points"
+    },
+    {
+      "sample": "6764",
+      "space_id": "9",
+      "error": "empty polygon points"
+    },
+    {
+      "sample": "6764",
+      "space_id": "10",
+      "error": "empty polygon points"
+    },
+    {
+      "sample": "6764",
+      "space_id": "11",
+      "error": "empty polygon points"
+    },
+    {
+      "sample": "6764",
+      "space_id": "12",
+      "error": "empty polygon points"
+    },
+    {
+      "sample": "6764",
+      "space_id": "13",
+      "error": "empty polygon points"
+    },
+    {
+      "sample": "6764",
+      "space_id": "14",
+      "error": "empty polygon points"
+    },
+    {
+      "sample": "6764",
+      "space_id": "15",
+      "error": "empty polygon points"
+    },
+    {
+      "sample": "6764",
+      "space_id": "16",
+      "error": "empty polygon points"
+    },
+    {
+      "sample": "6764",
+      "space_id": "17",
+      "error": "empty polygon points"
+    },
+    {
+      "sample": "6764",
+      "space_id": "18",
+      "error": "empty polygon points"
+    },
+    {
+      "sample": "6764",
+      "space_id": "19",
+      "error": "empty polygon points"
+    },
+    {
+      "sample": "6764",
+      "space_id": "20",
+      "error": "empty polygon points"
+    },
+    {
+      "sample": "6764",
+      "space_id": "21",
+      "error": "empty polygon points"
+    },
+    {
+      "sample": "6764",
+      "space_id": "22",
+      "error": "empty polygon points"
+    },
+    {
+      "sample": "6764",
+      "space_id": "23",
+      "error": "empty polygon points"
+    },
+    {
+      "sample": "6764",
+      "space_id": "24",
+      "error": "empty polygon points"
+    },
+    {
+      "sample": "6764",
+      "space_id": "25",
+      "error": "empty polygon points"
+    },
+    {
+      "sample": "6764",
+      "space_id": "26",
+      "error": "empty polygon points"
+    },
+    {
+      "sample": "6764",
+      "space_id": "27",
+      "error": "empty polygon points"
+    },
+    {
+      "sample": "6764",
+      "space_id": "28",
+      "error": "empty polygon points"
+    },
+    {
+      "sample": "6765",
+      "space_id": "1",
+      "error": "empty polygon points"
+    },
+    {
+      "sample": "6765",
+      "space_id": "2",
+      "error": "empty polygon points"
+    },
+    {
+      "sample": "6765",
+      "space_id": "3",
+      "error": "empty polygon points"
+    },
+    {
+      "sample": "6765",
+      "space_id": "4",
+      "error": "empty polygon points"
+    },
+    {
+      "sample": "6765",
+      "space_id": "5",
+      "error": "empty polygon points"
+    },
+    {
+      "sample": "6765",
+      "space_id": "6",
+      "error": "empty polygon points"
+    },
+    {
+      "sample": "6765",
+      "space_id": "7",
+      "error": "empty polygon points"
+    },
+    {
+      "sample": "6765",
+      "space_id": "8",
+      "error": "empty polygon points"
+    },
+    {
+      "sample": "6765",
+      "space_id": "9",
+      "error": "empty polygon points"
+    },
+    {
+      "sample": "6765",
+      "space_id": "10",
+      "error": "empty polygon points"
+    },
+    {
+      "sample": "6765",
+      "space_id": "11",
+      "error": "empty polygon points"
+    },
+    {
+      "sample": "6765",
+      "space_id": "12",
+      "error": "empty polygon points"
+    },
+    {
+      "sample": "6765",
+      "space_id": "13",
+      "error": "empty polygon points"
+    },
+    {
+      "sample": "6765",
+      "space_id": "14",
+      "error": "empty polygon points"
+    },
+    {
+      "sample": "6765",
+      "space_id": "15",
+      "error": "empty polygon points"
+    },
+    {
+      "sample": "6765",
+      "space_id": "16",
+      "error": "empty polygon points"
+    },
+    {
+      "sample": "6765",
+      "space_id": "17",
+      "error": "empty polygon points"
+    },
+    {
+      "sample": "6765",
+      "space_id": "18",
+      "error": "empty polygon points"
+    },
+    {
+      "sample": "6765",
+      "space_id": "19",
+      "error": "empty polygon points"
+    },
+    {
+      "sample": "6765",
+      "space_id": "20",
+      "error": "empty polygon points"
+    },
+    {
+      "sample": "6765",
+      "space_id": "21",
+      "error": "empty polygon points"
+    },
+    {
+      "sample": "6765",
+      "space_id": "22",
+      "error": "empty polygon points"
+    },
+    {
+      "sample": "6765",
+      "space_id": "23",
+      "error": "empty polygon points"
+    },
+    {
+      "sample": "6765",
+      "space_id": "24",
+      "error": "empty polygon points"
+    },
+    {
+      "sample": "6765",
+      "space_id": "25",
+      "error": "empty polygon points"
+    },
+    {
+      "sample": "6765",
+      "space_id": "26",
+      "error": "empty polygon points"
+    },
+    {
+      "sample": "6765",
+      "space_id": "27",
+      "error": "empty polygon points"
+    },
+    {
+      "sample": "6765",
+      "space_id": "28",
+      "error": "empty polygon points"
+    },
+    {
+      "sample": "6766",
+      "space_id": "1",
+      "error": "empty polygon points"
+    },
+    {
+      "sample": "6766",
+      "space_id": "2",
+      "error": "empty polygon points"
+    },
+    {
+      "sample": "6766",
+      "space_id": "3",
+      "error": "empty polygon points"
+    },
+    {
+      "sample": "6766",
+      "space_id": "4",
+      "error": "empty polygon points"
+    },
+    {
+      "sample": "6766",
+      "space_id": "5",
+      "error": "empty polygon points"
+    },
+    {
+      "sample": "6766",
+      "space_id": "6",
+      "error": "empty polygon points"
+    },
+    {
+      "sample": "6766",
+      "space_id": "7",
+      "error": "empty polygon points"
+    },
+    {
+      "sample": "6766",
+      "space_id": "8",
+      "error": "empty polygon points"
+    },
+    {
+      "sample": "6766",
+      "space_id": "9",
+      "error": "empty polygon points"
+    },
+    {
+      "sample": "6766",
+      "space_id": "10",
+      "error": "empty polygon points"
+    },
+    {
+      "sample": "6766",
+      "space_id": "11",
+      "error": "empty polygon points"
+    },
+    {
+      "sample": "6766",
+      "space_id": "12",
+      "error": "empty polygon points"
+    },
+    {
+      "sample": "6766",
+      "space_id": "13",
+      "error": "empty polygon points"
+    },
+    {
+      "sample": "6766",
+      "space_id": "14",
+      "error": "empty polygon points"
+    },
+    {
+      "sample": "6766",
+      "space_id": "15",
+      "error": "empty polygon points"
+    },
+    {
+      "sample": "6766",
+      "space_id": "16",
+      "error": "empty polygon points"
+    }
+  ],
+  "representative_annotation": [
+    {
+      "_id": {
+        "$oid": "68c1a690aaceeb2f79041942"
+      },
+      "_cls": "Polyline",
+      "attributes": {},
+      "tags": [],
+      "label": "parking_space",
+      "points": [
+        [
+          [
+            0.2171875,
+            0.3194444444444444
+          ],
+          [
+            0.2265625,
+            0.25833333333333336
+          ],
+          [
+            0.253125,
+            0.2569444444444444
+          ],
+          [
+            0.240625,
+            0.3194444444444444
+          ]
+        ]
+      ],
+      "index": 1,
+      "closed": true,
+      "filled": true,
+      "occupancy_status": "not occupied",
+      "space_id": 1
+    },
+    {
+      "_id": {
+        "$oid": "68c1a690aaceeb2f79041943"
+      },
+      "_cls": "Polyline",
+      "attributes": {},
+      "tags": [],
+      "label": "parking_space",
+      "points": [
+        [
+          [
+            0.25390625,
+            0.2569444444444444
+          ],
+          [
+            0.27734375,
+            0.2569444444444444
+          ],
+          [
+            0.26875,
+            0.3236111111111111
+          ],
+          [
+            0.2421875,
+            0.3236111111111111
+          ]
+        ]
+      ],
+      "index": 2,
+      "closed": true,
+      "filled": true,
+      "occupancy_status": "not occupied",
+      "space_id": 2
+    }
+  ]
+}

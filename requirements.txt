@@ -1,0 +1,11 @@
+# TensorFlow 2.22 provides Linux wheels for the workspace's Python 3.14 runtime.
+tensorflow==2.22.0
+numpy>=1.26,<3
+pandas>=2.2,<4
+opencv-python>=4.9,<5
+matplotlib>=3.8,<4
+seaborn>=0.13,<1
+scikit-learn>=1.4,<2
+pillow>=10,<13
+tqdm>=4.66,<5
+fiftyone>=1.0,<2
