@@ -14,11 +14,10 @@ CONFUSION_DIR = RESULTS_DIR / "confusion_matrices"
 REPORTS_DIR = RESULTS_DIR / "reports"
 LOG_DIR = ROOT_DIR / "logs"
 
-IMAGE_SIZE = (128, 128)
-BATCH_SIZE = 64
-EPOCHS = 10
+IMAGE_SIZE = (160, 160)  # height, width; fixed across all architectures
+BATCH_SIZE = 32
 RANDOM_SEED = 42
-              # maximum epochs for each training stage
+EPOCHS = 20                 # maximum epochs for each training stage
 HEAD_EPOCHS = 10
 LEARNING_RATE = 1e-3
 FINE_TUNE_LEARNING_RATE = 1e-5
