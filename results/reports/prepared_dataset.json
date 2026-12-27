@@ -1,0 +1,28 @@
+{
+  "source_images": 12416,
+  "grouping": "parking lot + acquisition date",
+  "group_count": 100,
+  "split_group_counts": {
+    "train": 57,
+    "validation": 22,
+    "test": 21
+  },
+  "split_class_counts": {
+    "train": {
+      "vacant": 234153,
+      "occupied": 226674
+    },
+    "validation": {
+      "occupied": 45331,
+      "vacant": 45227
+    },
+    "test": {
+      "occupied": 46071,
+      "vacant": 50040
+    }
+  },
+  "total_crops": 647496,
+  "error_count": 72032,
+  "manifest": "/home/minte/project/smart_parking/processed_dataset/manifest.csv",
+  "random_seed": 42
+}
